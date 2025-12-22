@@ -8,8 +8,8 @@ import org.springframework.web.bind.annotation.ResponseBody;
 public class HelloController {
 
     @GetMapping("/hello") //url 매핑 --> ' hello() <-->  /hello ' , ★ class 매핑이 아닌 메소드() 매핑
-//    @ResponseBody
-    public String hello(){
+    @ResponseBody
+    public String hi(){
         return "hello";
 
     }
